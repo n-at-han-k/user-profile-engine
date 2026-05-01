@@ -1,5 +1,7 @@
 # user_profile_engine
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/n-at-han-k/user-profile-engine)
+
 A template for creating Ruby gems.
 
 ## Usage
